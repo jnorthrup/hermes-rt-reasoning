@@ -1,0 +1,16 @@
+name: rt-reasoning
+label: RT Reasoning Decoder
+kind: standalone
+version: 0.1.0
+author: jnorthrup
+license: MIT
+homepage: https://github.com/jnorthrup/hermes-rt-reasoning
+description: >
+  Decodes the subq.ai rt1.0. reasoning-channel framing. /rt <blob> renders a pasted
+  blob; a post_api_request hook decodes rt1.0. text in responses and appends to
+  <profile>/rt-reasoning/decode.log. The inner payload format is NOT decoded; the
+  plugin reports a hexdump and entropy for it.
+requires_hermes: ">=0.22.0"
+provides_tools: []
+provides_hooks:
+  - post_api_request
